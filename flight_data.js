@@ -18,12 +18,64 @@
      tags[] / url / urlLabel / fitAirports[] / note / addedAt
    ============================================================ */
 window.FLIGHT_WATCH_DATA = {
-  version: '2026-11-24a',
-  updatedAt: '2026-11-24T19:00:00+09:00',
+  version: '2026-12-04a',
+  updatedAt: '2026-12-04T12:25:00+09:00',
   // 前回更新から新しく検出した deal の id（画面で NEW バッジが付きます）
-  newIds: ['peach-bf-202611', 'scoot-bf-202611', 'sq-bf-202611'],
+  newIds: ['rakuten-travel-supersale-202612', 'peach-tpe-kix-202612'],
 
   deals: [
+    {
+      id: 'rakuten-travel-supersale-202612',
+      airline: '楽天トラベル',
+      color: '#bf0000',
+      title: 'スーパーSALE（海外ツアー最大5万円OFF／海外ホテル+15%ポイント）',
+      kind: 'sale',
+      product: 'package',
+      area: 'other',
+      start: '2026-12-04T20:00:00+09:00',
+      end: '2026-12-28T09:59:00+09:00',
+      travel: '2026-12-01〜2027-05-31（海外航空券・ツアー）',
+      priceMain: '海外ツアー 最大50,000円OFFクーポン',
+      priceSub: '海外ホテルは+15%ポイント（上限5,000P）／抽選で最大全額ポイントバック',
+      conditions: [
+        '本セール：2026年12月4日(金)20:00〜12月28日(月)9:59（先行セールは12月1日〜4日19:59）',
+        '海外ツアー(航空券+ホテル)最大50,000円OFF。モアナ・サーフライダー限定60,000円OFFは先着10枚',
+        '海外ホテル＋15%ポイントは事前エントリー必須（Booking.com経由の予約は対象外）',
+        '抽選ポイントバックは1予約5,000円以上・オンラインカード決済のみ、1人1件まで'
+      ],
+      tags: ['海外ツアー', 'ホテル', 'OTA', '本日20時開始'],
+      fitAirports: [],
+      url: 'https://event.travel.rakuten.co.jp/special/supersale/',
+      urlLabel: '楽天トラベル スーパーSALE',
+      note: '今夜20:00開始。海外ツアーの比較対象として押さえておく枠。',
+      addedAt: '2026-12-04'
+    },
+    {
+      id: 'peach-tpe-kix-202612',
+      airline: 'Peach（ピーチ）',
+      color: '#ba007c',
+      title: '台湾発「輕鬆飛（気軽に飛ぼう）」セール（台北→関空 片道1,280台湾ドル〜）',
+      kind: 'sale',
+      product: 'flight',
+      area: 'taiwan',
+      start: '2026-12-04T13:00:00+09:00',
+      end: '2026-12-08T00:59:00+09:00',
+      travel: '2026-12-09〜2027-03-27',
+      priceMain: '台北→関空・羽田 ／ 高雄→関空 片道 1,280台湾ドル〜（約6,300円）',
+      priceSub: '台湾発のみ対象・燃油なし・諸税/手数料/手荷物は別途',
+      conditions: [
+        '販売期間：2026年12月4日12:00〜12月7日23:59（台湾時間）＝日本時間12月4日13:00〜12月8日0:59',
+        '対象：台北→大阪(関西)/東京(羽田)/名古屋(中部)/沖縄(那覇)、高雄→大阪(関西)',
+        '日本発の往路は対象外（帰国便だけを安く押さえる使い方）',
+        '1,280台湾ドルはキャンペーン最低運賃。路線・日付ごとの実額は公式の空席照会で確認'
+      ],
+      tags: ['台湾', '復路', 'LCC', '台湾発'],
+      fitAirports: ['TPE', 'KHH', 'KIX', 'HND', 'NGO', 'OKA'],
+      url: 'https://www.flypeach.com/tw/um/specials/sale/sale',
+      urlLabel: 'Peach台湾公式セール',
+      note: '台湾からの帰国便狙い。日本発の往路は別途手配が必要。',
+      addedAt: '2026-12-04'
+    },
     {
       id: 'peach-bf-202611',
       airline: 'Peach（ピーチ）',
